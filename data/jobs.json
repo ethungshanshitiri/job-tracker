@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T04:39:57.663Z",
-  "totalActive": 12,
+  "generatedAt": "2026-12-01T12:13:28.374Z",
+  "totalActive": 11,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-11-30T04:03:11.502Z",
+      "checkedAt": "2026-12-01T11:37:57.371Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -44,7 +44,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-30T04:03:48.199Z",
+      "checkedAt": "2026-12-01T11:38:33.054Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -100,7 +100,7 @@
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
       "advertDate": "2026-04-23",
       "status": "active",
-      "checkedAt": "2026-11-30T04:04:19.295Z",
+      "checkedAt": "2026-12-01T11:39:00.343Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -178,7 +178,7 @@
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-30T04:05:56.913Z",
+      "checkedAt": "2026-12-01T11:40:37.513Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -256,7 +256,7 @@
       "url": "https://www.iitbbs.ac.in/wp-content/uploads/2024/07/RollingFacultyAdvt2024.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-30T04:09:11.323Z",
+      "checkedAt": "2026-12-01T11:44:23.819Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -312,7 +312,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-30T04:10:21.586Z",
+      "checkedAt": "2026-12-01T11:45:35.182Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -368,7 +368,7 @@
       "url": "https://facap.iitpkd.ac.in/sites/faculty-recruitment.iitp-portal.local/files/2026-07/Advt.%20No._%20IITPKD_R_F_03_2026%20Dated_%2009%20July%202026.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-30T04:13:31.689Z",
+      "checkedAt": "2026-12-01T11:49:03.936Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -391,8 +391,8 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-11-30T04:14:18.182Z",
-      "pagesScanned": 24,
+      "checkedAt": "2026-12-01T11:49:56.450Z",
+      "pagesScanned": 23,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -447,7 +447,7 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-30T04:16:02.294Z",
+      "checkedAt": "2026-12-01T11:50:25.607Z",
       "pagesScanned": 23,
       "jobs": [
         {
@@ -503,7 +503,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-11-30T04:18:24.417Z",
+      "checkedAt": "2026-12-01T11:52:33.199Z",
       "pagesScanned": 12,
       "jobs": [
         {
@@ -559,8 +559,8 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-11-30T04:23:52.628Z",
-      "pagesScanned": 30,
+      "checkedAt": "2026-12-01T11:58:16.135Z",
+      "pagesScanned": 29,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -627,40 +627,6 @@
           "confidence": "high",
           "deadlineType": null,
           "notes": "Active application page found, but the closing date is stated relatively. Verify on official page."
-        }
-      ]
-    },
-    {
-      "id": "nit-mizoram",
-      "name": "NIT Mizoram",
-      "type": "NIT",
-      "url": "https://nitmz.ac.in/wp-content/uploads/2026/10/NIT-Mizoram_Advertisement-for-Faculty-Recruitment-Vol-16_30.10.2026.pdf",
-      "advertDate": "2026-10-30",
-      "status": "active",
-      "checkedAt": "2026-11-30T04:37:07.486Z",
-      "pagesScanned": 30,
-      "jobs": [
-        {
-          "rank": "Assistant Professor",
-          "department": "Electrical Engineering",
-          "departmentFamily": "electrical_engineering",
-          "deadline": "2026-11-30",
-          "rolling": false,
-          "applicationMode": "Fixed deadline",
-          "confidence": "high",
-          "deadlineType": "application_deadline",
-          "notes": null
-        },
-        {
-          "rank": "Associate Professor",
-          "department": "Electrical Engineering",
-          "departmentFamily": "electrical_engineering",
-          "deadline": "2026-11-30",
-          "rolling": false,
-          "applicationMode": "Fixed deadline",
-          "confidence": "high",
-          "deadlineType": "application_deadline",
-          "notes": null
         }
       ]
     }
