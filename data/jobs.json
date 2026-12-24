@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:43:50.858Z",
+  "generatedAt": "2026-12-24T03:42:10.156Z",
   "totalActive": 12,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-12-23T03:11:53.305Z",
+      "checkedAt": "2026-12-24T03:04:38.365Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -44,7 +44,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-23T03:12:28.785Z",
+      "checkedAt": "2026-12-24T03:05:15.783Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -100,8 +100,8 @@
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
       "advertDate": "2026-04-23",
       "status": "active",
-      "checkedAt": "2026-12-23T03:12:54.003Z",
-      "pagesScanned": 30,
+      "checkedAt": "2026-12-24T03:05:42.741Z",
+      "pagesScanned": 14,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -178,7 +178,7 @@
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-23T03:14:33.842Z",
+      "checkedAt": "2026-12-24T03:07:45.825Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -256,7 +256,7 @@
       "url": "https://www.iitbbs.ac.in/wp-content/uploads/2024/07/RollingFacultyAdvt2024.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-23T03:18:00.968Z",
+      "checkedAt": "2026-12-24T03:11:03.736Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -312,7 +312,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-23T03:19:11.699Z",
+      "checkedAt": "2026-12-24T03:12:21.158Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -368,7 +368,7 @@
       "url": "https://facap.iitpkd.ac.in/sites/faculty-recruitment.iitp-portal.local/files/2026-07/Advt.%20No._%20IITPKD_R_F_03_2026%20Dated_%2009%20July%202026.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-23T03:22:43.792Z",
+      "checkedAt": "2026-12-24T03:18:17.959Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -391,8 +391,8 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-12-23T03:23:35.661Z",
-      "pagesScanned": 17,
+      "checkedAt": "2026-12-24T03:19:11.025Z",
+      "pagesScanned": 25,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -447,8 +447,8 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-23T03:24:44.394Z",
-      "pagesScanned": 23,
+      "checkedAt": "2026-12-24T03:20:52.182Z",
+      "pagesScanned": 18,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -503,7 +503,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-23T03:28:06.920Z",
+      "checkedAt": "2026-12-24T03:25:22.430Z",
       "pagesScanned": 11,
       "jobs": [
         {
@@ -559,7 +559,7 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-12-23T03:35:49.503Z",
+      "checkedAt": "2026-12-24T03:32:54.832Z",
       "pagesScanned": 29,
       "jobs": [
         {
@@ -637,7 +637,7 @@
       "url": "https://www.nita.ac.in/Notice_21-12-2026_Advt-JRF-PI-MHSS-GK-Dec26_admin.pdf",
       "advertDate": "2026-12-17",
       "status": "active",
-      "checkedAt": "2026-12-23T03:38:01.000Z",
+      "checkedAt": "2026-12-24T03:35:53.654Z",
       "pagesScanned": 4,
       "jobs": [
         {
