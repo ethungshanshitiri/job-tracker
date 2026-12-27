@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:21:27.138Z",
+  "generatedAt": "2026-12-27T02:54:46.811Z",
   "totalActive": 12,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-12-26T02:49:44.682Z",
+      "checkedAt": "2026-12-27T02:21:52.950Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -44,7 +44,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-26T02:50:23.037Z",
+      "checkedAt": "2026-12-27T02:22:29.960Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -100,7 +100,7 @@
       "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
       "advertDate": "2026-04-23",
       "status": "active",
-      "checkedAt": "2026-12-26T02:50:49.011Z",
+      "checkedAt": "2026-12-27T02:22:54.678Z",
       "pagesScanned": 4,
       "jobs": [
         {
@@ -156,7 +156,7 @@
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-26T02:51:46.230Z",
+      "checkedAt": "2026-12-27T02:24:00.404Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -234,7 +234,7 @@
       "url": "https://www.iitbbs.ac.in/wp-content/uploads/2024/07/RollingFacultyAdvt2024.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-26T02:55:12.550Z",
+      "checkedAt": "2026-12-27T02:27:32.903Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -290,7 +290,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-26T02:56:20.461Z",
+      "checkedAt": "2026-12-27T02:29:24.557Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -346,7 +346,7 @@
       "url": "https://facap.iitpkd.ac.in/sites/faculty-recruitment.iitp-portal.local/files/2026-07/Advt.%20No._%20IITPKD_R_F_03_2026%20Dated_%2009%20July%202026.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-26T03:01:41.055Z",
+      "checkedAt": "2026-12-27T02:34:07.607Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -369,8 +369,8 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-12-26T03:02:29.886Z",
-      "pagesScanned": 17,
+      "checkedAt": "2026-12-27T02:35:02.679Z",
+      "pagesScanned": 25,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -425,7 +425,7 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-26T03:03:54.961Z",
+      "checkedAt": "2026-12-27T02:36:51.936Z",
       "pagesScanned": 23,
       "jobs": [
         {
@@ -481,7 +481,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-26T03:07:26.459Z",
+      "checkedAt": "2026-12-27T02:40:21.601Z",
       "pagesScanned": 11,
       "jobs": [
         {
@@ -537,8 +537,8 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-12-26T03:13:13.155Z",
-      "pagesScanned": 30,
+      "checkedAt": "2026-12-27T02:45:50.043Z",
+      "pagesScanned": 29,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -615,7 +615,7 @@
       "url": "https://www.nita.ac.in/Notice_21-12-2026_Advt-JRF-PI-MHSS-GK-Dec26_admin.pdf",
       "advertDate": "2026-12-17",
       "status": "active",
-      "checkedAt": "2026-12-26T03:16:00.864Z",
+      "checkedAt": "2026-12-27T02:49:31.829Z",
       "pagesScanned": 4,
       "jobs": [
         {
