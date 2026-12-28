@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T02:54:46.811Z",
-  "totalActive": 12,
+  "generatedAt": "2026-12-28T03:13:18.412Z",
+  "totalActive": 11,
   "scraper": "v2 — homepage crawl, 3-hop depth",
   "results": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.iitm.ac.in/careers/prospective-faculty",
       "advertDate": "2025-04-11",
       "status": "active",
-      "checkedAt": "2026-12-27T02:21:52.950Z",
+      "checkedAt": "2026-12-28T02:43:55.001Z",
       "pagesScanned": 28,
       "jobs": [
         {
@@ -44,7 +44,7 @@
       "url": "https://www.iitb.ac.in/job-vacancy-ad/rolling-advertisement-no-l-1025-26",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:22:29.960Z",
+      "checkedAt": "2026-12-28T02:44:33.854Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -94,69 +94,13 @@
       ]
     },
     {
-      "id": "iit-delhi",
-      "name": "IIT Delhi",
-      "type": "IIT",
-      "url": "https://home.iitd.ac.in/jobs-iitd/index.php",
-      "advertDate": "2026-04-23",
-      "status": "active",
-      "checkedAt": "2026-12-27T02:22:54.678Z",
-      "pagesScanned": 4,
-      "jobs": [
-        {
-          "rank": "Assistant Professor",
-          "department": "Electrical Engineering",
-          "departmentFamily": "electrical_engineering",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "Electronics & Communication Engineering",
-          "departmentFamily": "electronics_communication",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Assistant Professor",
-          "department": "Computer Science & Engineering",
-          "departmentFamily": "computer_science",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        },
-        {
-          "rank": "Associate Professor",
-          "department": "Computer Science & Engineering",
-          "departmentFamily": "computer_science",
-          "deadline": null,
-          "rolling": true,
-          "applicationMode": "Rolling basis",
-          "confidence": "high",
-          "deadlineType": null,
-          "notes": null
-        }
-      ]
-    },
-    {
       "id": "iit-kharagpur",
       "name": "IIT Kharagpur",
       "type": "IIT",
       "url": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:24:00.404Z",
+      "checkedAt": "2026-12-28T02:45:57.706Z",
       "pagesScanned": 2,
       "jobs": [
         {
@@ -234,7 +178,7 @@
       "url": "https://www.iitbbs.ac.in/wp-content/uploads/2024/07/RollingFacultyAdvt2024.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:27:32.903Z",
+      "checkedAt": "2026-12-28T02:49:18.544Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -290,7 +234,7 @@
       "url": "https://iitgn.ac.in/careers/faculty-rolling-advertisement",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:29:24.557Z",
+      "checkedAt": "2026-12-28T02:50:32.859Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -346,7 +290,7 @@
       "url": "https://facap.iitpkd.ac.in/sites/faculty-recruitment.iitp-portal.local/files/2026-07/Advt.%20No._%20IITPKD_R_F_03_2026%20Dated_%2009%20July%202026.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:34:07.607Z",
+      "checkedAt": "2026-12-28T02:55:07.465Z",
       "pagesScanned": 30,
       "jobs": [
         {
@@ -369,7 +313,7 @@
       "url": "https://www.iitdh.ac.in/faculty-recruitment",
       "advertDate": "2019-05-01",
       "status": "active",
-      "checkedAt": "2026-12-27T02:35:02.679Z",
+      "checkedAt": "2026-12-28T02:55:55.923Z",
       "pagesScanned": 25,
       "jobs": [
         {
@@ -425,7 +369,7 @@
       "url": "https://iitgoa.ac.in/wp-content/uploads/Rolling-Advertisement-Updated-v1-21.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:36:51.936Z",
+      "checkedAt": "2026-12-28T02:56:33.926Z",
       "pagesScanned": 23,
       "jobs": [
         {
@@ -481,7 +425,7 @@
       "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__abdfa712-5dc5-4488-a83a-69bbb09d0aba_.pdf",
       "advertDate": null,
       "status": "active",
-      "checkedAt": "2026-12-27T02:40:21.601Z",
+      "checkedAt": "2026-12-28T03:00:03.179Z",
       "pagesScanned": 11,
       "jobs": [
         {
@@ -537,8 +481,8 @@
       "url": "https://www.nits.ac.in/faculty-recruitment-2026",
       "advertDate": "2026-05-20",
       "status": "active",
-      "checkedAt": "2026-12-27T02:45:50.043Z",
-      "pagesScanned": 29,
+      "checkedAt": "2026-12-28T03:05:34.993Z",
+      "pagesScanned": 30,
       "jobs": [
         {
           "rank": "Assistant Professor",
@@ -615,7 +559,7 @@
       "url": "https://www.nita.ac.in/Notice_21-12-2026_Advt-JRF-PI-MHSS-GK-Dec26_admin.pdf",
       "advertDate": "2026-12-17",
       "status": "active",
-      "checkedAt": "2026-12-27T02:49:31.829Z",
+      "checkedAt": "2026-12-28T03:07:56.472Z",
       "pagesScanned": 4,
       "jobs": [
         {
